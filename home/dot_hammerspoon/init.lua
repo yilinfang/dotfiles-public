@@ -70,6 +70,7 @@ local shortcuts = {
   { hyper, 'W', launch('WeChat') },
   { hyper, 'T', launch('RTM') },
   { hyper, 'S', launch('Spotify') },
+  { hyper, 'A', launch('Antinote') },
   { hyper, 'N', launch('UpNote') },
   { hyper, 'M', launch('Mole') },
   { hyper, 'R', launch('Rex') },
