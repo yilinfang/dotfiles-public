@@ -54,7 +54,14 @@
   "enable_language_server": false,
   // Enable lsps on selected languages
   "languages": {
-    "Python": { "enable_language_server": true },
+    "Python": {
+      "enable_language_server": true,
+      "language_servers": [
+        // Enable ty and ruff only
+        "ty",
+        "ruff",
+      ],
+    },
   },
   // I don't use debugger
   "debugger": {
