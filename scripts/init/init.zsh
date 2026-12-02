@@ -53,11 +53,11 @@ safe_alias tat 'tmux attach -t'
 # lazygit
 safe_alias lg 'lazygit'
 
-# herdr
-safe_alias h 'herdr'
-safe_alias hsr 'herdr server reload-config'
-safe_alias hss 'herder-server-stop'
-safe_alias hwcq 'herder-workspace-create-quick'
+# # herdr
+# safe_alias h 'herdr'
+# safe_alias hsr 'herdr server reload-config'
+# safe_alias hss 'herder-server-stop'
+# safe_alias hwcq 'herder-workspace-create-quick'
 
 # claude
 safe_alias c 'claude --dangerously-skip-permissions'

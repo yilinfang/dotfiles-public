@@ -10,7 +10,7 @@ difftastic = { version = "latest", exe = "difft" }
 fd = "latest"
 fzf = "latest"
 "github:gokcehan/lf" = "latest"
-herdr = "latest"
+# herdr = "latest"
 lazygit = "latest"
 neovim = "latest"
 node = "lts"
