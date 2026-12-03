@@ -1,10 +1,4 @@
 {
-  "remove_trailing_whitespace_on_save": false,
-  "title_bar": {
-    "show_sign_in": false,
-  },
-  "show_whitespaces": "trailing",
-  "format_on_save": "on",
   "ssh_connections": [
     {
       "host": "w3cil-24-gpu",
@@ -19,6 +13,18 @@
       ],
     },
   ],
+  "title_bar": {
+    "show_sign_in": false,
+  },
+  "toolbar": {
+    "quick_actions": true,
+    "selections_menu": true,
+    "agent_review": false,
+    "code_actions": true,
+  },
+  "show_whitespaces": "trailing",
+  "remove_trailing_whitespace_on_save": false,
+  "format_on_save": "on",
   "base_keymap": "VSCode",
   "buffer_font_family": "MonoLisaCode NL",
   "buffer_font_size": 13.0,
@@ -63,12 +69,12 @@
       ],
     },
   },
-  // I don't use debugger
-  "debugger": {
-    "button": false,
-  },
-  "gutter": {
-    "breakpoints": false,
-    "runnables": false,
-  },
+  // // I don't use debugger
+  // "debugger": {
+  //   "button": false,
+  // },
+  // "gutter": {
+  //   "breakpoints": false,
+  //   "runnables": false,
+  // },
 }

@@ -5,10 +5,16 @@
       "shift shift": "file_finder::Toggle",
     },
   },
+  // {
+  //   "context": "Editor && vim_mode == insert",
+  //   "bindings": {
+  //     "j j": "vim::NormalBefore",
+  //   },
+  // },
   {
-    "context": "Editor && vim_mode == insert",
+    "context": "Editor",
     "bindings": {
-      "j j": "vim::NormalBefore",
+      "f1": "editor::ToggleBookmarkWithLabel",
     },
   },
 ]
