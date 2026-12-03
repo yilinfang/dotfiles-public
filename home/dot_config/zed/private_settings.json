@@ -17,10 +17,7 @@
     "show_sign_in": false,
   },
   "toolbar": {
-    "quick_actions": true,
-    "selections_menu": true,
     "agent_review": false,
-    "code_actions": true,
   },
   "show_whitespaces": "trailing",
   "remove_trailing_whitespace_on_save": false,

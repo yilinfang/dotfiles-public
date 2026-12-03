@@ -14,7 +14,19 @@
   {
     "context": "Editor",
     "bindings": {
-      "f1": "editor::ToggleBookmarkWithLabel",
+      "f1": "editor::ToggleBookmark",
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "shift-f1": "editor::ToggleBookmarkWithLabel",
+    },
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "cmd-shift-f1": "editor::ViewBookmarks",
     },
   },
 ]
