@@ -31,9 +31,9 @@
   "cli_default_open_behavior": "new_window",
   "disable_ai": true,
   "icon_theme": {
-    "dark": "Zed (Default)",
-    "light": "Zed (Default)",
     "mode": "dark",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)",
   },
   "project_panel": {
     "dock": "left",
@@ -48,9 +48,9 @@
     "font_fallbacks": ["Symbols Nerd Font Mono"],
   },
   "theme": {
-    "dark": "One Dark",
-    "light": "One Light",
     "mode": "dark",
+    "light": "One Light",
+    "dark": "One Dark",
   },
   "ui_font_size": 16,
   // Disable all lsp by default
