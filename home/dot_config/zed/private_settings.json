@@ -30,11 +30,7 @@
   },
   "cli_default_open_behavior": "new_window",
   "disable_ai": true,
-  "icon_theme": {
-    "mode": "dark",
-    "light": "Zed (Default)",
-    "dark": "Zed (Default)",
-  },
+  "icon_theme": "Zed (Default)",
   "project_panel": {
     "dock": "left",
   },
@@ -47,11 +43,7 @@
   "terminal": {
     "font_fallbacks": ["Symbols Nerd Font Mono"],
   },
-  "theme": {
-    "mode": "dark",
-    "light": "One Light",
-    "dark": "One Dark",
-  },
+  "theme": "Ayu Dark",
   "ui_font_size": 16,
   // Disable all lsp by default
   "enable_language_server": false,
