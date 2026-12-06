@@ -78,21 +78,11 @@ safe_alias cxs 'claude --model sonnet --effort high'
 safe_alias cr 'claude --resume'
 safe_alias ca 'claude agents'
 
-# # lfcd
-# LFCD="$HOME/.lf/lfcd.sh"
-# if [ -f "$LFCD" ]; then
-# 	source "$LFCD"
-# fi
-
-# yazi
-function y() {
-	local tmp cwd
-	tmp="$(mktemp -t "yazi-cwd.XXXXXX")"
-	command yazi "$@" --cwd-file="$tmp"
-	IFS= read -r -d '' cwd <"$tmp"
-	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd" || builtin true
-	command rm -f -- "$tmp"
-}
+# lfcd
+LFCD="$HOME/.lf/lfcd.sh"
+if [ -f "$LFCD" ]; then
+	source "$LFCD"
+fi
 
 # fzf
 eval "$(fzf --bash)"
