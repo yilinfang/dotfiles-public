@@ -46,10 +46,22 @@ local function runKeepMacAwake(action, callback)
   end
 end
 
+local function isKeepAwakeRunning(status)
+  return status:find('is running with PID', 1, true) ~= nil
+end
+
 local function toggleKeepAwake()
   runKeepMacAwake('status', function(status)
-    local running = status:find('is running with PID', 1, true)
-    runKeepMacAwake(running and 'stop' or 'start', hs.alert.show)
+    runKeepMacAwake(isKeepAwakeRunning(status) and 'stop' or 'start', hs.alert.show)
+  end)
+end
+
+-- Start keep-mac-awake if it is not already running
+local function ensureKeepAwake()
+  runKeepMacAwake('status', function(status)
+    if not isKeepAwakeRunning(status) then
+      runKeepMacAwake('start', hs.alert.show)
+    end
   end)
 end
 
@@ -92,5 +104,9 @@ end
 -- NOTE: One important detail to call out here is that hs.reload() destroys the current Lua interpreter and creates a
 -- new one. Any code after hs.reload() in the same function would not be called.
 hs.hotkey.bind(hyperCmd, 'R', hs.reload)
+
+-- Start keep-mac-awake when Hammerspoon starts or the config loads
+ensureKeepAwake()
+
 -- Show notification after reload
 hs.alert.show('Hammerspoon config loaded')
