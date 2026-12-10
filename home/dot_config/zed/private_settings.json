@@ -43,7 +43,7 @@
   "terminal": {
     "font_fallbacks": ["Symbols Nerd Font Mono"],
   },
-  "theme": "Ayu Dark",
+  "theme": "One Dark",
   "ui_font_size": 16,
   // Disable all lsp by default
   "enable_language_server": false,
