@@ -1,10 +1,15 @@
 # Theme
 config-file = ?auto/theme.ghostty
 
+# # Font
+# font-family = ""
+# font-family = "MonoLisaCode NL"
+# adjust-underline-position = 2
+# font-family = "Symbols Nerd Font Mono"
 # Font
 font-family = ""
-font-family = "MonoLisaCode NL"
-adjust-underline-position = 2
+font-family = "JetBrains Maple Mono"
+font-feature = -calt, -liga, -dlig
 font-family = "Symbols Nerd Font Mono"
 
 # Window

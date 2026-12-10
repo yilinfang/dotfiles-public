@@ -41,7 +41,13 @@
     "metrics": false,
   },
   "terminal": {
+    "font_family": "JetBrains Maple Mono",
     "font_fallbacks": ["Symbols Nerd Font Mono"],
+    "font_features": {
+      "calt": false,
+      "liga": false,
+      "dlig": false,
+    },
   },
   "theme": "One Dark",
   "ui_font_size": 16,
