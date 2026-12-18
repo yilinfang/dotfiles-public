@@ -6,6 +6,7 @@
                 "rules": [
                     {
                         "description": "Windows-style input switching: Left Ctrl + Left Shift",
+                        "enabled": false,
                         "manipulators": [
                             {
                                 "from": {
