@@ -6,7 +6,6 @@
                 "rules": [
                     {
                         "description": "Windows-style input switching: Left Ctrl + Left Shift",
-                        "enabled": false,
                         "manipulators": [
                             {
                                 "from": {
@@ -23,7 +22,12 @@
                                         "modifiers": ["left_control"]
                                     }
                                 ],
-                                "to_if_alone": [{ "key_code": "fn" }],
+                                "to_if_alone": [
+                                    {
+                                        "key_code": "spacebar",
+                                        "modifiers": ["left_control"]
+                                    }
+                                ],
                                 "type": "basic"
                             }
                         ]
