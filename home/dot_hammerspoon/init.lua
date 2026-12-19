@@ -77,7 +77,7 @@ local shortcuts = {
   -- { hyper, 'B', launch('Google Chrome') },
   { hyper, 'B', launch('Brave Browser') },
   { hyper, 'C', launch('Visual Studio Code') },
-  { hyper, 'Z', launch('Zed') },
+  -- { hyper, 'Z', launch('Zed') },
   { hyper, 'P', launch('Enpass') },
   { hyper, 'W', launch('WeChat') },
   { hyper, 'T', launch('RTM') },
