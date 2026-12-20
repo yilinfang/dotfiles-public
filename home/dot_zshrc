@@ -94,12 +94,16 @@ ZSH_CUSTOM="$HOME/.zsh" # NOTE: Set custom folder to ~/.zsh
 # Add wisely, as too many plugins slow down shell startup.
 plugins=(
 	# extract
+	eza
 	ssh
 	# universalarchive
 	# External plugins
 	zsh-autosuggestions
 	zsh-syntax-highlighting
 )
+
+# eza plugin configurations
+zstyle ':omz:plugins:eza' 'icons' yes
 
 # HACK: Add $HOME/.local/share/zsh/site-functions to completions path
 fpath=($HOME/.local/share/zsh/site-functions $fpath)
@@ -114,16 +118,16 @@ export PATH=$HOME/.local/bin:$PATH
 # Set XDG_CONFIG_HOME to "$HOME/.config" if not already set
 export XDG_CONFIG_HOME="$HOME/.config"
 
-# Replace ls with eza
-if command -v eza >/dev/null 2>&1; then
-	alias ls='eza --color=always --icons=always --group-directories-first'
-	alias la='ls -a'
-	alias ll='ls -l'
-	alias lla='ll -a'
-	alias lt='ls -l --tree --level=2 --git'
-	alias lta='lt -a'
-	alias l='lla'
-fi
+# # Replace ls with eza
+# if command -v eza >/dev/null 2>&1; then
+# 	alias ls='eza --color=always --icons=always --group-directories-first'
+# 	alias la='ls -a'
+# 	alias ll='ls -l'
+# 	alias lla='ll -a'
+# 	alias lt='ls -l --tree --level=2 --git'
+# 	alias lta='lt -a'
+# 	alias l='lla'
+# fi
 
 # # kitten ssh
 # alias kssh="kitten ssh"
