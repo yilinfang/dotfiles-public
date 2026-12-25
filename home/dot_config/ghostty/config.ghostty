@@ -2,10 +2,13 @@
 config-file = ?auto/theme.ghostty
 
 # Font
+# font-family = ""
+# font-family = "MonoLisaCode NL"
+# adjust-underline-position = 2
+# font-family = "Symbols Nerd Font Mono"
 font-family = ""
-font-family = "MonoLisaCode NL"
-adjust-underline-position = 2
-font-family = "Symbols Nerd Font Mono"
+font-family = "JetBrains Maple Mono"
+font-feature = "-calt,-liga,-dlig"
 
 # Window
 window-padding-balance = true

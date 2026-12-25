@@ -41,10 +41,16 @@
     "metrics": false,
   },
   "terminal": {
-    "font_fallbacks": ["Symbols Nerd Font Mono"],
+    // "font_fallbacks": ["Symbols Nerd Font Mono"],
+    "font_family": "JetBrains Maple Mono",
+    "font_feature": {
+      "calt": false,
+      "liga": false,
+      "dlig": false,
+    },
   },
   "theme": "One Dark",
-  "ui_font_size": 16,
+  "ui_font_size": 16.0,
   // Disable all lsp by default
   "enable_language_server": false,
   // Enable lsps on selected languages
