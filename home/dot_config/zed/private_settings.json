@@ -23,10 +23,16 @@
   "remove_trailing_whitespace_on_save": false,
   "format_on_save": "on",
   "base_keymap": "VSCode",
-  "buffer_font_family": "MonoLisaCode NL",
+  // "buffer_font_family": "MonoLisaCode NL",
+  "buffer_font_family": "JetBrains Maple Mono",
+  "buffer_font_features": {
+    "calt": false,
+    "liga": false,
+    "dlig": false,
+  },
   "buffer_font_size": 13.0,
   "buffer_line_height": {
-    "custom": 1.25,
+    "custom": 1.2,
   },
   "cli_default_open_behavior": "new_window",
   "disable_ai": true,
