@@ -30,10 +30,7 @@
   // },
   "buffer_font_family": "JetBrains Maple Mono",
   "buffer_font_features": {
-    // Disable ligatures
-    "calt": false,
-    "liga": false,
-    "dlig": false,
+    "calt": false, // Disable ligatures
   },
   "buffer_font_size": 13.0,
   "buffer_line_height": {
@@ -55,10 +52,7 @@
     // "font_fallbacks": ["Symbols Nerd Font Mono"],
     "font_family": "JetBrains Maple Mono",
     "font_feature": {
-      // Disable ligatures
-      "calt": false,
-      "liga": false,
-      "dlig": false,
+      "calt": false, // Disable ligatures
     },
   },
   "theme": "One Dark",

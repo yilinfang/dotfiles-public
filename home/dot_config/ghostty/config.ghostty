@@ -8,7 +8,7 @@ config-file = ?auto/theme.ghostty
 # font-family = "Symbols Nerd Font Mono"
 font-family = ""
 font-family = "JetBrains Maple Mono"
-font-feature = "-calt,-liga,-dlig"
+font-feature = -calt
 
 # Window
 window-padding-balance = true
