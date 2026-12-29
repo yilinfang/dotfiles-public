@@ -129,8 +129,8 @@ export XDG_CONFIG_HOME="$HOME/.config"
 # 	alias l='lla'
 # fi
 
-# # kitten ssh
-# alias kssh="kitten ssh"
+# kitten ssh
+alias kssh="kitten ssh"
 
 # # replace age with rage
 # alias age="rage"
