@@ -71,7 +71,8 @@ local shortcuts = {
   -- Modifiers, Key, Action
 
   -- General Shortcuts for Applications
-  { hyper, 'return', launch('Ghostty') },
+  { hyper, 'return', launch('kitty') },
+  -- { hyper, 'return', launch('Ghostty') },
   { hyperCmd, 'return', launch('OpenInTerminal-Lite') },
   { hyper, 'E', launch('Finder') },
   -- { hyper, 'B', launch('Google Chrome') },
